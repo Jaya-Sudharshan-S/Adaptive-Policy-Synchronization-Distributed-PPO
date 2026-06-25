@@ -1,0 +1,12 @@
+env_id: CartPole-v1
+n_workers: 4
+n_envs: 8
+n_steps: 256
+total_timesteps: 500_000
+lr: 3.0e-4
+update_epochs: 4
+n_minibatches: 4
+sync_mode: aps
+kl_threshold: 0.1
+benchmark_timesteps: 100_000
+target_reward: 400.0

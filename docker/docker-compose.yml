@@ -1,0 +1,8 @@
+services:
+  train:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../results:/app/results
+    command: python scripts/train_local.py --config configs/lunarlander.yaml

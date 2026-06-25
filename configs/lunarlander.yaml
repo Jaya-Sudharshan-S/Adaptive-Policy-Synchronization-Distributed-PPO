@@ -1,0 +1,15 @@
+env_id: LunarLander-v2
+n_workers: 4
+n_envs: 16
+n_steps: 1024
+total_timesteps: 5_000_000
+lr: 5.0e-4
+update_epochs: 30
+n_minibatches: 8
+gamma: 0.99
+gae_lambda: 0.95
+sync_mode: aps
+kl_threshold: 0.1
+max_staleness: 10
+benchmark_timesteps: 200_000
+target_reward: 200.0
